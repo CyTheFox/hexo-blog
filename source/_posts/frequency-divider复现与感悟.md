@@ -4,9 +4,9 @@ copyright_author: CaoTheFox
 date: 2026-12-07 19:28:00
 cover: /img/简化网络.png
 tags:
-  - MC，Terraria，杀戮尖塔，铁锈战争，电棍，哈姆，古神，蕾忍
-categories:
   - 技术
+categories:
+  - tech
 ---
 ![幻灯片1.PNG](/img/20261207_193726_ofo1.png)
 

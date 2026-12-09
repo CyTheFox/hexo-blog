@@ -1,6 +1,7 @@
 ---
 title: AminOS_x86_64.iso：常识
 copyright_author: HIOPLE
+copyright_type: original
 date: 2026-11-26 10:28:00
 cover: /img/aminos-cover.png
 tags:

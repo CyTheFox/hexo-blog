@@ -1,6 +1,7 @@
 ---
 title: README 面子工程
 copyright_author: HIOPLE
+copyright_type: original
 date: 2026-11-06 23:00:00
 cover: /img/githubxmd.png
 tags:

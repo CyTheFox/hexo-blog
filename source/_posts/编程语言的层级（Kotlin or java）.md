@@ -1,6 +1,7 @@
 ---
 title: 编程语言的层级（Kotlin or Java）
 copyright_author: HIOPLE
+copyright_type: original
 date: 2026-11-05 10:59:00
 cover: /img/ktandjava.png
 tags:

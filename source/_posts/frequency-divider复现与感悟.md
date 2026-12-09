@@ -1,6 +1,7 @@
 ---
 title: Frequency Divider复现与感悟
 copyright_author: CaoTheFox
+copyright_type: original
 date: 2026-12-07 19:28:00
 cover: /img/简化网络.png
 tags:

@@ -1,6 +1,7 @@
 ---
 title: Fletcher 校验和
 copyright_author: HIOPLE
+copyright_type: original
 date: 2026-11-21 17:27:00
 cover: /img/crc.png
 tags:

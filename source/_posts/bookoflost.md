@@ -1,6 +1,7 @@
 ---
 title: 迷途之书
 copyright_author: HIOPLE
+copyright_type: original
 date: 2026-11-17 20:31:00
 cover: /img/bookoflost.png
 tags:

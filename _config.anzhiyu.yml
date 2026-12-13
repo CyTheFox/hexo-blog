@@ -1238,7 +1238,7 @@ dynamicEffect:
 # 插入代码到头部 </head> 之前 和 底部 </body> 之前
 inject:
   head:
-    - <link rel="stylesheet" href="/blog/css/custom.css?v=20261121a">
+    - <link rel="stylesheet" href="/blog/css/custom.css?v=20261213a">
   bottom:
     - <script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],processEscapes:true,processEnvironments:true,tags:'ams'},svg:{fontCache:'local'},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
     - <script defer src="/blog/vditor/dist/js/mathjax/tex-svg-full.js"></script>

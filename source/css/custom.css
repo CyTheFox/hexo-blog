@@ -622,3 +622,91 @@ mjx-container[jax="SVG"] > svg {
   max-width: 100%;
   height: auto;
 }
+
+/* GitHub Alerts (GFM Callouts) */
+.markdown-alert {
+  --alert-color: #0969da;
+  --alert-bg: rgba(9, 105, 218, 0.06);
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 0.25rem solid var(--alert-color);
+  border-radius: 6px;
+  background-color: var(--alert-bg);
+  color: inherit;
+}
+
+.markdown-alert > :first-child {
+  margin-top: 0 !important;
+}
+
+.markdown-alert > :last-child {
+  margin-bottom: 0 !important;
+}
+
+.markdown-alert .markdown-alert-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 0.5rem 0 !important;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--alert-color);
+}
+
+.markdown-alert .markdown-alert-icon {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1rem;
+  height: 1rem;
+  fill: currentColor;
+}
+
+.markdown-alert.markdown-alert-note {
+  --alert-color: #0969da;
+  --alert-bg: rgba(9, 105, 218, 0.06);
+}
+
+.markdown-alert.markdown-alert-tip {
+  --alert-color: #1a7f37;
+  --alert-bg: rgba(26, 127, 55, 0.06);
+}
+
+.markdown-alert.markdown-alert-important {
+  --alert-color: #8250df;
+  --alert-bg: rgba(130, 80, 223, 0.06);
+}
+
+.markdown-alert.markdown-alert-warning {
+  --alert-color: #9a6700;
+  --alert-bg: rgba(154, 103, 0, 0.07);
+}
+
+.markdown-alert.markdown-alert-caution {
+  --alert-color: #cf222e;
+  --alert-bg: rgba(207, 34, 46, 0.06);
+}
+
+[data-theme="dark"] .markdown-alert.markdown-alert-note {
+  --alert-color: #4493f8;
+  --alert-bg: rgba(68, 147, 248, 0.1);
+}
+
+[data-theme="dark"] .markdown-alert.markdown-alert-tip {
+  --alert-color: #3fb950;
+  --alert-bg: rgba(63, 185, 80, 0.1);
+}
+
+[data-theme="dark"] .markdown-alert.markdown-alert-important {
+  --alert-color: #ab7df8;
+  --alert-bg: rgba(171, 125, 248, 0.1);
+}
+
+[data-theme="dark"] .markdown-alert.markdown-alert-warning {
+  --alert-color: #d29922;
+  --alert-bg: rgba(210, 153, 34, 0.1);
+}
+
+[data-theme="dark"] .markdown-alert.markdown-alert-caution {
+  --alert-color: #f85149;
+  --alert-bg: rgba(248, 81, 73, 0.1);
+}

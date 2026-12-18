@@ -13,7 +13,6 @@
   },
   "dependencies": {
     "hexo": "^8.0.0",
-    "hexo-butterfly-extjs": "^1.5.8",
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category": "^2.0.0",
     "hexo-generator-index": "^4.0.0",
@@ -25,7 +24,6 @@
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
     "hexo-theme-anzhiyu": "^1.7.0",
-    "hexo-theme-butterfly": "^5.7.0",
     "hexo-theme-landscape": "^1.0.0"
   }
 }

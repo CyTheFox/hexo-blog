@@ -16,7 +16,7 @@
 
 - **静态网站生成器**：Hexo 8.1.2
 - **运行环境**：Node.js 20
-- **主题**：AnZhiYu、Butterfly、Landscape
+- **主题**：AnZhiYu、Landscape
 - **模板与内容渲染**：EJS、Pug、Marked、Stylus
 - **站点扩展**：文章归档、分类、标签、搜索数据库生成器
 
